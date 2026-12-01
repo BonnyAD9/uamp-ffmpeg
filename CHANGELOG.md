@@ -1,6 +1,6 @@
 # CHANGELOG
 
-## future
+## v0.1.1
 ### Fixes
 - Fix overflows for negative timestamps.
 
